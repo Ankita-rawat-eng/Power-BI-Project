@@ -1,0 +1,92 @@
+OrderID,CustomerID,OrderDate,CarMake,CarModel,PaintColor,DealSize,SalesAmount,Country,Region,CustomerSegment,OrderYear,OrderMonth
+1001,1,2020-01-15,Tesla,Model S,White,Large,125000,USA,North America,Corporate,2020,1
+1002,2,2020-03-22,Tesla,Model 3,Silver,Medium,55000,Germany,Europe,Individual,2020,3
+1003,3,2020-05-10,Tesla,Model X,Green,Large,110000,USA,North America,Fleet,2020,5
+1004,4,2020-07-08,Tesla,Model Y,Blue,Small,48000,UK,Europe,Individual,2020,7
+1005,5,2020-09-30,Tesla,Model 3,Red,Medium,52000,Australia,Australia,Corporate,2020,9
+1006,6,2020-11-05,Tesla,Model S,Yellow,Large,120000,Japan,Asia,Individual,2020,11
+1007,7,2021-02-14,Tesla,Model X,White,Large,115000,USA,North America,Fleet,2021,2
+1008,8,2021-04-18,Tesla,Model Y,Silver,Medium,50000,France,Europe,Corporate,2021,4
+1009,9,2021-06-22,Tesla,Model 3,Green,Small,45000,Canada,North America,Individual,2021,6
+1010,10,2021-08-11,Tesla,Model S,Blue,Large,122000,USA,North America,Fleet,2021,8
+1011,11,2021-10-05,Tesla,Model X,Red,Medium,53000,Germany,Europe,Corporate,2021,10
+1012,12,2021-12-12,Tesla,Model 3,Yellow,Small,47000,China,Asia,Individual,2021,12
+1013,13,2022-01-20,Tesla,Model Y,White,Medium,51000,USA,North America,Fleet,2022,1
+1014,14,2022-02-28,Tesla,Model S,Silver,Large,124000,UK,Europe,Corporate,2022,2
+1015,15,2022-04-05,Tesla,Model 3,Green,Small,46000,Australia,Australia,Individual,2022,4
+1016,16,2022-05-15,Tesla,Model X,Blue,Medium,54000,Japan,Asia,Fleet,2022,5
+1017,17,2022-07-22,Tesla,Model Y,Red,Small,49000,France,Europe,Individual,2022,7
+1018,18,2022-09-30,Tesla,Model 3,Yellow,Medium,52000,Canada,North America,Corporate,2022,9
+1019,19,2022-11-11,Tesla,Model S,White,Large,126000,USA,North America,Fleet,2022,11
+1020,20,2022-12-25,Tesla,Model X,Silver,Large,118000,Germany,Europe,Corporate,2022,12
+1021,21,2020-02-10,BMW,330i,White,Medium,58000,USA,North America,Individual,2020,2
+1022,22,2020-04-18,BMW,X5,Silver,Large,75000,UK,Europe,Corporate,2020,4
+1023,23,2020-06-22,BMW,530e,Green,Medium,62000,Canada,North America,Fleet,2020,6
+1024,24,2020-08-15,BMW,X3,Blue,Small,52000,Australia,Australia,Individual,2020,8
+1025,25,2020-10-30,BMW,M4,Red,Large,85000,Japan,Asia,Corporate,2020,10
+1026,26,2021-01-05,BMW,X7,Yellow,Large,92000,USA,North America,Fleet,2021,1
+1027,27,2021-03-12,BMW,430i,White,Medium,56000,France,Europe,Individual,2021,3
+1028,28,2021-05-20,BMW,X5,Silver,Large,76000,Germany,Europe,Corporate,2021,5
+1029,29,2021-07-07,BMW,330e,Green,Small,49000,China,Asia,Individual,2021,7
+1030,30,2021-09-18,BMW,X3,Blue,Medium,53000,UK,Europe,Fleet,2021,9
+1031,31,2021-11-22,BMW,M4,Red,Large,86000,USA,North America,Corporate,2021,11
+1032,32,2022-02-05,BMW,X7,Yellow,Large,93000,Canada,North America,Fleet,2022,2
+1033,33,2022-04-10,BMW,430i,White,Medium,57000,Australia,Australia,Individual,2022,4
+1034,34,2022-06-15,BMW,X5,Silver,Large,77000,Japan,Asia,Corporate,2022,6
+1035,35,2022-08-20,BMW,330e,Green,Small,50000,Germany,Europe,Individual,2022,8
+1036,36,2022-10-25,BMW,X3,Blue,Medium,54000,France,Europe,Fleet,2022,10
+1037,37,2022-12-30,BMW,M4,Red,Large,87000,USA,North America,Corporate,2022,12
+1038,38,2020-01-25,Mercedes,C-Class,White,Medium,59000,UK,Europe,Individual,2020,1
+1039,39,2020-03-30,Mercedes,GLE,Silver,Large,78000,Germany,Europe,Corporate,2020,3
+1040,40,2020-05-15,Mercedes,E-Class,Green,Medium,63000,USA,North America,Fleet,2020,5
+1041,41,2020-07-22,Mercedes,GLC,Blue,Small,53000,Canada,North America,Individual,2020,7
+1042,42,2020-09-18,Mercedes,AMG GT,Red,Large,88000,Japan,Asia,Corporate,2020,9
+1043,43,2020-11-11,Mercedes,GLS,Yellow,Large,95000,Australia,Australia,Fleet,2020,11
+1044,44,2021-02-14,Mercedes,A-Class,White,Small,42000,France,Europe,Individual,2021,2
+1045,45,2021-04-20,Mercedes,GLE,Silver,Large,79000,China,Asia,Corporate,2021,4
+1046,46,2021-06-25,Mercedes,E-Class,Green,Medium,64000,USA,North America,Fleet,2021,6
+1047,47,2021-08-30,Mercedes,GLC,Blue,Medium,54000,UK,Europe,Individual,2021,8
+1048,48,2021-10-15,Mercedes,AMG GT,Red,Large,89000,Germany,Europe,Corporate,2021,10
+1049,49,2021-12-20,Mercedes,GLS,Yellow,Large,96000,Canada,North America,Fleet,2021,12
+1050,50,2022-01-10,Mercedes,A-Class,White,Small,43000,Japan,Asia,Individual,2022,1
+1051,51,2022-03-15,Mercedes,GLE,Silver,Large,80000,Australia,Australia,Corporate,2022,3
+1052,52,2022-05-20,Mercedes,E-Class,Green,Medium,65000,USA,North America,Fleet,2022,5
+1053,53,2022-07-25,Mercedes,GLC,Blue,Small,55000,France,Europe,Individual,2022,7
+1054,54,2022-09-30,Mercedes,AMG GT,Red,Large,90000,China,Asia,Corporate,2022,9
+1055,55,2022-11-05,Mercedes,GLS,Yellow,Large,97000,UK,Europe,Fleet,2022,11
+1056,56,2020-02-20,Audi,A4,White,Medium,56000,Germany,Europe,Individual,2020,2
+1057,57,2020-04-25,Audi,Q7,Silver,Large,77000,USA,North America,Corporate,2020,4
+1058,58,2020-06-30,Audi,A6,Green,Medium,62000,Canada,North America,Fleet,2020,6
+1059,59,2020-08-05,Audi,Q5,Blue,Small,52000,Australia,Australia,Individual,2020,8
+1060,60,2020-10-10,Audi,RS5,Red,Large,85000,Japan,Asia,Corporate,2020,10
+1061,61,2020-12-15,Audi,Q8,Yellow,Large,92000,UK,Europe,Fleet,2020,12
+1062,62,2021-01-20,Audi,A3,White,Small,41000,France,Europe,Individual,2021,1
+1063,63,2021-03-25,Audi,Q7,Silver,Large,78000,China,Asia,Corporate,2021,3
+1064,64,2021-05-30,Audi,A6,Green,Medium,63000,USA,North America,Fleet,2021,5
+1065,65,2021-07-05,Audi,Q5,Blue,Medium,53000,Germany,Europe,Individual,2021,7
+1066,66,2021-09-10,Audi,RS5,Red,Large,86000,Canada,North America,Corporate,2021,9
+1067,67,2021-11-15,Audi,Q8,Yellow,Large,93000,Australia,Australia,Fleet,2021,11
+1068,68,2022-01-20,Audi,A3,White,Small,42000,Japan,Asia,Individual,2022,1
+1069,69,2022-03-25,Audi,Q7,Silver,Large,79000,USA,North America,Corporate,2022,3
+1070,70,2022-05-30,Audi,A6,Green,Medium,64000,UK,Europe,Fleet,2022,5
+1071,71,2022-07-05,Audi,Q5,Blue,Small,54000,France,Europe,Individual,2022,7
+1072,72,2022-09-10,Audi,RS5,Red,Large,87000,China,Asia,Corporate,2022,9
+1073,73,2022-11-15,Audi,Q8,Yellow,Large,94000,Germany,Europe,Fleet,2022,11
+1074,74,2020-01-05,Porsche,911,White,Large,120000,USA,North America,Corporate,2020,1
+1075,75,2020-03-10,Porsche,Cayenne,Silver,Large,95000,UK,Europe,Individual,2020,3
+1076,1,2020-05-15,Porsche,Taycan,Green,Large,110000,Canada,North America,Fleet,2020,5
+1077,2,2020-07-20,Porsche,Macan,Blue,Medium,65000,Australia,Australia,Individual,2020,7
+1078,3,2020-09-25,Porsche,Panamera,Red,Large,115000,Japan,Asia,Corporate,2020,9
+1079,4,2020-11-30,Porsche,911,Yellow,Large,125000,Germany,Europe,Fleet,2020,11
+1080,5,2021-02-05,Porsche,Cayenne,White,Large,96000,France,Europe,Individual,2021,2
+1081,6,2021-04-10,Porsche,Taycan,Silver,Large,112000,China,Asia,Corporate,2021,4
+1082,7,2021-06-15,Porsche,Macan,Green,Medium,66000,USA,North America,Fleet,2021,6
+1083,8,2021-08-20,Porsche,Panamera,Blue,Large,116000,UK,Europe,Individual,2021,8
+1084,9,2021-10-25,Porsche,911,Red,Large,126000,Canada,North America,Corporate,2021,10
+1085,10,2021-12-30,Porsche,Cayenne,Yellow,Large,97000,Australia,Australia,Fleet,2021,12
+1086,11,2022-01-05,Porsche,Taycan,White,Large,113000,Japan,Asia,Individual,2022,1
+1087,12,2022-03-10,Porsche,Macan,Silver,Medium,67000,USA,North America,Corporate,2022,3
+1088,13,2022-05-15,Porsche,Panamera,Green,Large,117000,Germany,Europe,Fleet,2022,5
+1089,14,2022-07-20,Porsche,911,Blue,Large,127000,France,Europe,Individual,2022,7
+1090,15,2022-09-25,Porsche,Cayenne,Red,Large,98000,China,Asia,Corporate,2022,9
+1091,16,2022-11-30,Porsche,Taycan,Yellow,Large,114000,UK,Europe,Fleet,2022,11
